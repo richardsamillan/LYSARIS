@@ -5,7 +5,7 @@ export default function Logo() {
       className="flex items-center gap-2"
       aria-label="Lysaris, inicio"
     >
-      <svg width="26" height="26" viewBox="00 40 40" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">
         <g fill="#C9941F">
           {Array.from({ length: 8 }).map((_, i) => (
             <ellipse

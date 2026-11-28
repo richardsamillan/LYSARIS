@@ -10,7 +10,7 @@ const icons = {
 export default function TopBar() {
   return (
     <div className="hidden md:block">
-      <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-2">
+      <div className="max-w-8xl mx-auto flex items-center justify-between px-6 py-2">
         <ul className="flex items-center gap-4">
           {socials.map(({ id, label, href }) => {
             const Icon = icons[id];
@@ -29,7 +29,6 @@ export default function TopBar() {
             );
           })}
         </ul>
-
         <span className="text-xs text-ink/70 border border-ink/15 rounded-full px-3 py-1">
           S/ PEN
         </span>
