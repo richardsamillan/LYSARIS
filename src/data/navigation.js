@@ -1,3 +1,6 @@
+export const WHATSAPP_URL = "https://wa.me/51937111149";
+export const PROMO_LINK = { label: "Promociones", href: "#promociones" };
+
 export const socials = [
   { id: "facebook", label: "Facebook", href: "https://facebook.com/" },
   { id: "instagram", label: "Instagram", href: "https://instagram.com/" },
@@ -5,8 +8,8 @@ export const socials = [
 ];
 
 export const categories = [
-  { id: "classic", label: "Classic", href: "#classic" },
-  { id: "prime", label: "Prime", href: "#prime" },
-  { id: "home", label: "Home", href: "#home" },
-  { id: "ocasiones", label: "Ocasiones", href: "#ocasiones" },
+  { id: "info", label: "Información", href: "#info" },
+  { id: "xpress", label: "Productos más vendidos", href: "#xpress" },
+  { id: "girasoles", label: "Girasoles", href: "#girasoles" },
+  { id: "contacto", label: "Contáctanos", href: "#contactanos" },
 ];

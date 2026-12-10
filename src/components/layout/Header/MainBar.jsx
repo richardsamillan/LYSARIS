@@ -1,9 +1,10 @@
 import { Menu, Search, User, ShoppingBag, MapPin } from "lucide-react";
 import Logo from "../../ui/Logo";
+import Container from "../../ui/Container";
 
 export default function MainBar({ onMenuClick, district, onLocationClick }) {
   return (
-    <div className="max-w-6xl mx-auto grid grid-cols-3 items-center px-6 py-3">
+    <Container className="grid grid-cols-3 items-center py-3">
       {/* Izquierda */}
       <div className="flex items-center">
         {/* Hamburguesa (solo móvil) */}
@@ -57,6 +58,6 @@ export default function MainBar({ onMenuClick, district, onLocationClick }) {
           <ShoppingBag size={20} />
         </button>
       </div>
-    </div>
+    </Container>
   );
 }
